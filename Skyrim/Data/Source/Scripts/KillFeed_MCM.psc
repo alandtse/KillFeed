@@ -30,7 +30,7 @@ Function UpdateColorWithString(String sSetting)
     string stringSetting = "s" + sSetting
     string colorString = GetModSettingString(stringSetting)
 
-    int color = ColorStringToInt(colorString)    
+    int color = ColorStringToInt(colorString)
     SetModSettingInt(colorSetting, color)
 
     RefreshMenu()
@@ -53,15 +53,15 @@ Event OnConfigInit()
 
 	UpdateColorWithString("IconTint:Icons")
 	UpdateColorWithString("BgColor:Background")
-	
+
 endEvent
 
 Event OnGameReload()
 
 	parent.OnGameReload()
-	
+
 	OnConfigInit()
-	
+
 endEvent
 
 Event OnConfigOpen()
@@ -89,7 +89,7 @@ Event OnSettingChange(String a_ID)
 	elseif a_ID ==  "rTextColor:Text"
 		UpdateStringWithColor("TextColor:Text")
 		LoadMCMCategorySettings();
-	;	
+	;
 	elseif a_ID == "sTextColor:Player"
 		UpdateColorWithString("TextColor:Player")
 		LoadMCMCategorySettings();
@@ -127,5 +127,5 @@ Event OnSettingChange(String a_ID)
 	else
 		LoadMCMGenericSettings()
 	endif
-		
+
 endEvent
