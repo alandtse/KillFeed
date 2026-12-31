@@ -107,7 +107,7 @@ namespace ImGui::Renderer
 			}
 
 			static const auto [width, height] = RE::BSGraphics::Renderer::GetScreenSize();
-			const ImVec2      displaySize{ static_cast<float>(width), static_cast<float>(height) };
+			const ImVec2 displaySize{ static_cast<float>(width), static_cast<float>(height) };
 
 			g_vrClient.RenderHud(g_d3dDevice, g_d3dContext, displaySize, []() {
 				CauseOfDeathManager::GetSingleton()->ReloadIconsOnDemand();
